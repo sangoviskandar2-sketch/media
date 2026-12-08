@@ -1,0 +1,285 @@
+{
+ "note": "Журнал вышедших в Instagram роликов. Пишет публикатор сразу после публикации. Ролик из этого списка повторно НЕ публикуется.",
+ "published": {
+  "01": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/p10_01.mp4",
+   "match": "Агар ба ту «ман пулатро ду баробар мекун",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "02": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/p10_02.mp4",
+   "match": "Депозит 100$ → 50$. Барои баргаштан ба 1",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "05": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/p10_05.mp4",
+   "match": "Хабари бозор 🟡 Тилло ба поёнтарин сатҳи ",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "03": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/p10_03.mp4",
+   "match": "3 миф дар бораи трейдинг ❌",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "04": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/p10_04.mp4",
+   "match": "Тренд чист — дар 30 сония 📈",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "07": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/p10_07.mp4",
+   "match": "Санҷиш барои ту 🧠",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "09": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/p10_09.mp4",
+   "match": "Чаро Федрезерв ба биткоин ва тилло таъси",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "06": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/p10_06.mp4",
+   "match": "Чек-лист: 5 савол пеш аз ҳар савдо ✅",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "08": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/p10_08.mp4",
+   "match": "Кай аз демо ба пули ҳақиқӣ гузарам? 3 ша",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "pA": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/partner_A.mp4",
+   "match": "Барои роликҳоям ба ту пул медиҳам",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "10": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/p10_10.mp4",
+   "match": "Ду трейдер, депозити ҳар ду — 100$.",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "b10": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/b2_b10.mp4",
+   "match": "Риски 2% ё 20%? 📉",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "pB": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/partner_B.mp4",
+   "match": "3 қадам то даромади аввал бо телефон",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "b03": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/b2_b03.mp4",
+   "match": "Қасос аз бозор — роҳи тез ба сифр 😤",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "b07": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/b2_b07.mp4",
+   "match": "Шикасти бардурӯғ — доме барои навкорон 🪤",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "b02": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/b2_b02.mp4",
+   "match": "Плечо ×100: як фоиз — ва депозит сифр ⚠️",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "b01": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/b2_b01.mp4",
+   "match": "Стоп-лосс — камарбанди бехатарии трейдер 🚗",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "b09": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/b2_b09.mp4",
+   "match": "Нисфи савдоҳо хато — ва боз ҳам дар плюс 🧮",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "b04": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/b2_b04.mp4",
+   "match": "FOMO: чаро дар қулла мехарӣ 📈📉",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "b19": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/b2_b19.mp4",
+   "match": "Се хабари калон: 4–10 декабр 📅",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "av1": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/avatar_3qoida.mp4",
+   "match": "Чаро 90%-и трейдерҳо",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "f9_btc": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/f9_btc.mp4",
+   "match": "Хабари бозор 🟠 Биткоин аз нисф зиёд афтод.",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "c1_crash": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/c1_crash.mp4",
+   "match": "Хабари бозор 🔴 Бозори крипто имрӯз сурх аст.",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "b11": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/b2_b11.mp4",
+   "match": "Се минус паи ҳам — бас! ✋",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "b21": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/b2_b21.mp4",
+   "match": "Моҳӣ ва кирм 🐟🪝",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "av_b1": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/avatar_buffett.mp4",
+   "match": "Уоррен Баффет аз олам гузашт",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "b06": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/b2_b06.mp4",
+   "match": "Дастгирӣ ва муқовимат дар 30 сония 📊",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "b22": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/b2_b22.mp4",
+   "match": "Ду деҳқон 🌱",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "b13": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/b2_b13.mp4",
+   "match": "«Сигнал деҳ!» — ҷавоби ростқавлона 🎣",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "av_q1": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/avatar_100dollar.mp4",
+   "match": "«100$ дорам. Дар як моҳ чанд мебарам?»",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "b23": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/b2_b23.mp4",
+   "match": "Маймун ва кӯза 🐒",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "b08": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/b2_b08.mp4",
+   "match": "Як дақиқа ё чор соат? ⏱",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "b24": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/b2_b24.mp4",
+   "match": "Парранда ва тӯфон 🐦⛈",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "av_a1": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/avatar_martingale.mp4",
+   "match": "Баъд аз зарар ставкаро дучанд мекунӣ?",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "b14": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/b2_b14.mp4",
+   "match": "Трейдинг ё казино? 🎰📊",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "b25": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/b2_b25.mp4",
+   "match": "Мӯрча ва малах 🐜🦗",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "b05": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/b2_b05.mp4",
+   "match": "Як шамъ — чор нарх 🕯",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "av_a4": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/avatar_1foiz.mp4",
+   "match": "100$ ва ҳамагӣ 1% дар як рӯз",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "f8_tulips": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/f8_tulips.mp4",
+   "match": "Як пиёзи гул = як хона 🌷🏠",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  },
+  "b26": {
+   "video_url": "https://sangoviskandar2-sketch.github.io/media/reels/b2_b26.mp4",
+   "match": "Шикорчӣ ва ду харгӯш 🐇🐇",
+   "at": null,
+   "permalink": null,
+   "src": "backfill 08.12 (вышли до n1)"
+  }
+ }
+}
